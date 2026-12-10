@@ -1,0 +1,10 @@
+{
+  "name": "foreman",
+  "description": "Protocols for running a project across many Claude Code sessions: start a project from an idea, decision rounds with an advisor, a main session coordinating tracks, session hygiene, and an overnight hand-off.",
+  "version": "0.1.0",
+  "license": "MIT",
+  "author": {
+    "name": "GamehunterKaan",
+    "email": "kaan@kaangultekin.net"
+  }
+}

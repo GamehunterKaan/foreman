@@ -1,0 +1,15 @@
+{
+  "name": "foreman",
+  "description": "Protocols for multi-session Claude Code projects.",
+  "owner": {
+    "name": "GamehunterKaan",
+    "email": "kaan@kaangultekin.net"
+  },
+  "plugins": [
+    {
+      "name": "foreman",
+      "source": "./",
+      "description": "Decision rounds, session coordination and session hygiene for multi-session Claude Code projects."
+    }
+  ]
+}
