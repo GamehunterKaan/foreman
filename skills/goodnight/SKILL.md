@@ -14,15 +14,15 @@ night. Anything the user adds in `$ARGUMENTS` is a standing permission for tonig
 
 Ask everything in **one message**, then let them go:
 
-1. **Decisions:** collect the design questions the working sessions will foreseeably hit tonight
+1. **Decisions:** collect the owner's calls the working sessions will foreseeably hit tonight
    and put them as one numbered round, advisor's recommendation first (decision-rounds skill).
-   Anything not foreseen will be decided provisionally.
+   The advisor settles the technical ones; an owner's call not foreseen is decided provisionally.
 2. **Permissions for tonight**, unless `$ARGUMENTS` already says: may the machine be shut down
    when everything is done? Which lab or cloud jobs may run without asking?
 3. Anything they want ready by morning.
 
 If they're already gone (they said they're going to sleep, or `$ARGUMENTS` reads as a
-goodbye, such as "you may shut down when done"), skip the round: every new question becomes a
+goodbye, such as "you may shut down when done"), skip the round: every new owner's call becomes a
 provisional decision for the morning, and the permissions are what `$ARGUMENTS` and the standing
 ones say.
 
@@ -33,8 +33,8 @@ Follow the unattended rules in
 
 - With no other sessions (a one-track project), this session does the night's work itself under
   the same rules.
-- Tell each working session, in a few lines: the user is away; new design questions go to the
-  advisor and are recorded as provisional; stop only for irreversible or outward-facing actions;
+- Tell each working session, in a few lines: the user is away; owner's calls go to the advisor
+  and are recorded as provisional; stop only for irreversible or outward-facing actions;
   report "<name> done for tonight" when its work is pushed, its VMs are off and its resume notes
   are written.
 - Relay results as they land, so no session sits idle waiting on another; start follow-up work
@@ -52,7 +52,8 @@ permission to stop is left to finish.
 Write the main session's resume notes with a **For the morning** section:
 
 - What landed (commits, decisions), one line each.
-- **Waiting on you:** every provisional decision and new finding for the review round, each with
+- **Waiting on you:** every provisional decision (owner's calls only) and every finding that
+  needs the owner, for the review round, each with
   enough detail to answer it cold: the mechanism, the numbers, the options and the recommendation.
   This repeats the decision log on purpose: the brief is the one place a fact is written twice.
 - What runs next, and what is blocked on what.

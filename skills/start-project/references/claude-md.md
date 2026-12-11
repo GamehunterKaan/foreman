@@ -31,8 +31,9 @@ Use the SPEC glossary's words in code, UI, docs and logs: <the main words>.
 
 ## How we work
 
-- Design changes go to the product owner as a numbered question round, one recommended answer
-  per question (decision-rounds skill). Record the outcome in docs/decisions.md and SPEC.md in the
+- Decide small questions yourself; important technical ones go to the advisor, whose answer
+  settles them; only big or costly decisions go to the product owner, as a numbered question
+  round with a recommended answer (decision-rounds skill). Record the outcome in docs/decisions.md and SPEC.md in the
   same commit.
 - SPEC.md tracks behaviour: a behaviour change updates it in the same commit; a gap found in it is
   fixed or raised.
@@ -42,8 +43,8 @@ Use the SPEC glossary's words in code, UI, docs and logs: <the main words>.
 
 ## Session protocols
 
-- **Product owner:** the user. Design decisions are theirs; settled points and coordination are
-  the main session's.
+- **Product owner:** the user. Big or costly decisions are theirs; the advisor settles important
+  technical ones; settled points and coordination are the main session's.
 - **Decision log:** `docs/decisions.md`, entries `**D<n>. Title (who, date).**` [docs/decisions.md]
 - **Spec:** `SPEC.md`. [SPEC.md]
 - **Lessons:** `docs/lessons.md`. [docs/lessons.md]

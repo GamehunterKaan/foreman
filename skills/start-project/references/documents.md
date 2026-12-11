@@ -41,7 +41,8 @@ Why <project> is built the way it is. SPEC.md says *what*; this file says *why*,
 re-argues a settled choice without knowing its reason.
 
 - Read the relevant entries before proposing to change a decision.
-- Decisions are made with the product owner in numbered question rounds. Append the outcome here
+- Big or costly decisions are made with the product owner in numbered question rounds; the
+  advisor settles important technical ones. Append the outcome here
   and update SPEC.md in the same commit.
 - To reverse a decision, add an entry naming the one it supersedes; the old one stays.
 

@@ -11,7 +11,9 @@ whether it is configurable>. (2) <...>. *The price:* <what this leaves open, sai
 
 - Title says the outcome, not the question.
 - The parenthesis says who decided and when: `the product owner`, `the advisor's recommendation,
-  taken by the product owner`, or `provisional (advisor)`.
+  taken by the product owner`, `the advisor` (an advisor's call, final), `the session` (an
+  advisor's call in a project with no advisor), or `provisional (advisor)` (an owner's call made
+  while the owner was away).
 - *The price* is required whenever a trade-off was made: the next reader needs it to reopen the
   decision honestly.
 
@@ -54,8 +56,8 @@ Kept: only what two sessions could answer differently, where the difference woul
 
 ## Track A: <name> (#<issue>)
 
-1. **<Decision>.** Rec: <answer>. *Why:* <one or two lines>. `[reasoned]`
-2. **<Decision>.** Rec: <answer>. *Why:* <...>. `[memory]`: measure first on <venue>.
+1. **<Decision>.** Owner's call. Rec: <answer>. *Why:* <one or two lines>. `[reasoned]`
+2. **<Decision>.** Advisor's call. Rec: <answer>. *Why:* <...>. `[memory]`: measure first on <venue>.
 
 ## Spike S1: <question> (#<issue>)
 Candidate: <answer>. Measure: <what, where>. Result: <filled in when measured, with its D-number>.

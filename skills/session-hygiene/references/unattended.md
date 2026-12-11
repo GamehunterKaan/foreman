@@ -2,8 +2,8 @@
 
 ## While the user is away
 
-- **Keep working.** New design questions go to the advisor; apply its recommendation and record
-  it as provisional (decision-rounds skill). Settled points and coordination are the sessions'.
+- **Keep working.** Session's and advisor's calls go on as usual. An owner's call goes to the
+  advisor; apply its recommendation and record it as provisional (decision-rounds skill).
 - **Stop and wait** only for what is irreversible or outward-facing: cloud resources beyond a
   standing approval, purchases, keys and credentials, sending anything outside, deleting data,
   forcing a machine or VM off mid-update.

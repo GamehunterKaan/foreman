@@ -2,7 +2,8 @@
 
 Skills for running one software project with many Claude Code sessions at once: a **main
 session** that coordinates, **track sessions** that build in parallel, an **advisor session**
-that recommends, and a **product owner** (you) who decides design.
+that settles technical questions, and a **product owner** (you) who decides the big or costly
+calls.
 
 They grew out of a multi-milestone project with a dozen sessions and over 600 recorded decisions:
 the habits that kept the sessions from stepping on each other, stopping to wait on the owner,
@@ -62,10 +63,11 @@ What the skills assume:
 - **Decide before building.** Before a milestone, the advisor lists the decisions the tracks will
   hit, each with a recommendation and where it came from; what depends on real behaviour is
   measured in a spike first.
-- **Advisor first, owner decides.** Every design question goes to a stronger-model advisor
-  session, then to you as a numbered round with its recommendation marked.
-- **Never stop for a decision.** While you're away, sessions apply the advisor's answer as a
-  *provisional* entry and keep going; you review them in a batch.
+- **You see only the big calls.** Sessions decide small questions themselves; a stronger-model
+  advisor session settles the important technical ones; decisions that are big or cost money
+  come to you as a numbered round with the advisor's recommendation marked.
+- **Never stop for a decision.** While you're away, sessions apply the advisor's answer to your
+  calls as a *provisional* entry and keep going; you review them in a batch.
 - **Cut by directory.** Tracks own files, never share them; each gets a block of ten decision
   numbers so entries never collide.
 - **Notes outlive sessions.** Every session writes resume notes before it compacts or stops, and

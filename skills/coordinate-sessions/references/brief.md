@@ -15,8 +15,10 @@ Decided already (don't reopen): <decision numbers with a one-line gist each>.
 You own: <directories and files>. Others own: <neighbouring files you must not edit>; ask the
 main session if you need a change there.
 
-Decision numbers: D<n>–D<n+9>. New design questions: ask the advisor, apply its recommendation,
-record it as provisional (advisor), keep going.
+Decision numbers: D<n>–D<n+9>. New questions: decide small ones yourself; take important
+technical ones to the advisor and build its answer; big or costly ones go to the main session for
+the product owner's round, and you carry on with what doesn't depend on them (decision-rounds
+skill, "Whose call is it?").
 
 Landing order: <what must land before what>.
 

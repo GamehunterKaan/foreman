@@ -1,32 +1,44 @@
 ---
 name: decision-rounds
-description: How design decisions are asked, recommended, recorded and reviewed. Use when a design question comes up, before suggesting an answer to one, before a milestone's tracks start, when an answer depends on measuring something (a spike), when the product owner is away and work would otherwise stop on a decision, when recording a decision, or when collecting provisional decisions into a review round.
+description: Whose call a decision is (session, advisor or product owner), and how it is asked, recommended, recorded and reviewed. Use when a design or technical question comes up, before suggesting an answer to one, before a milestone's tracks start, when an answer depends on measuring something (a spike), when the product owner is away and work would otherwise stop on a decision, when recording a decision, or when collecting provisional decisions into a review round.
 ---
 
 # Decision rounds
 
-The product owner decides design; sessions decide everything else and keep working. A decision is
-asked once, recommended once, recorded once. Project names (decision log, spec, advisor session)
-come from the project's **Session protocols** block in CLAUDE.md.
+Most questions never leave the session; the advisor settles the important technical ones; the
+product owner sees only the big or costly ones. A decision is asked once, recommended once,
+recorded once. Project names (decision log, spec, advisor session) come from the project's
+**Session protocols** block in CLAUDE.md.
 
-## Is it a design question?
+## Whose call is it?
 
-- **Design:** behaviour a user or customer would notice, a security trade-off, a public interface,
-  scope, anything that amends an earlier decision.
-- **Not design:** plain readings of the spec, routing, status, file ownership between sessions,
-  landing order, which session does what. The session or the main session settles these and
-  says so in one line.
+Take the first tier that fits:
+
+1. **Owner's call:** the decision is big or has costs. It spends money; needs new accounts or
+   keys; takes an irreversible or outward-facing step that the Session protocols or a standing
+   approval don't already allow (cloud resources, purchases, sending anything outside, deleting
+   data); changes scope or a promised date; amends a decision the owner made; or accepts a
+   security risk that users or operators would carry.
+2. **Advisor's call:** an important technical question: hard to undo later, or two sessions could
+   answer it differently and the difference would show (the wire, stored data, a public
+   interface, security, what the operator sees). The advisor's answer settles it; record it and
+   build.
+3. **Session's call:** everything else, including plain readings of the spec, routing, landing
+   order, implementation details and small reversible behaviour. Decide, say so in one line, keep
+   working.
 
 ## Asking
 
-1. **Advisor first** (which advisor: below). Give it the question and the context it needs: the
-   spec sections, decision numbers, findings and numbers involved.
-2. **Then the product owner, as a numbered round.** One round at a time; each question stands on
-   its own (the owner may see only the question); options with their real cost; one recommended
-   answer, marked. The advisor's recommendation is the recommended answer. Where you disagree,
-   say so and why, beside it; never present your own view as the advisor's.
-3. **Settle up front.** Batch the decisions a piece of work will foreseeably need into one round
-   before the work starts, so sessions run without stopping (below).
+- **Advisor's call:** give the advisor (which one: below) the question and what it needs: the spec
+  sections, decision numbers, findings and numbers involved. Apply the answer and record it as
+  `the advisor`.
+- **Owner's call:** get the advisor's recommendation first when the question has a technical
+  side, then ask the owner as a **numbered round**. One round at a time; each question stands on
+  its own (the owner may see only the question); options with their real cost; one recommended
+  answer, marked. The advisor's recommendation is the recommended answer. Where you disagree,
+  say so and why, beside it; never present your own view as the advisor's.
+- **Settle up front.** Batch the owner's calls a piece of work will foreseeably need into one
+  round before the work starts, so sessions run without stopping (below).
 
 ## The advisor
 
@@ -41,10 +53,8 @@ Use the first that applies:
    and at least as strong as the main session's.
 2. **The built-in advisor tool**, if enabled: it sees only the calling session's transcript and
    re-sends all of it on every call, so keep it for a lone session or a quick check.
-3. **Neither:** recommend yourself, and say the recommendation is yours.
-
-Ask any advisor only important technical or design questions; plain readings and routing stay
-with the session.
+3. **Neither:** an advisor's call is yours; decide it and record it as `the session`. For an
+   owner's call, recommend yourself and say the recommendation is yours.
 
 ## Decisions ahead
 
@@ -58,8 +68,9 @@ recommendation and its **provenance**:
 - `[reasoned]` argued from what was read;
 - `[memory]` recalled, unmeasured: **measure first**, at the venue named.
 
-The list goes to the owner as rounds, grouped by track; it lives in the docs folder and is
-updated as answers land (format: [references/formats.md](references/formats.md#decisions-ahead-list)).
+Each item is marked owner's or advisor's call. The owner's calls go to the owner as rounds,
+grouped by track; the advisor's calls are recorded as decided. The list lives in the docs folder
+and is updated as answers land (format: [references/formats.md](references/formats.md#decisions-ahead-list)).
 
 ## Spikes
 
@@ -74,9 +85,10 @@ numbers, then ask again. Don't re-ask what they already answered.
 
 ## When the owner is away
 
-Ask the advisor, apply its recommendation, record it as **provisional (advisor)** and keep
-working. Stop and wait only for what is irreversible or outward-facing: cloud resources,
-purchases, keys, sending anything outside, deleting data.
+Advisor's and session's calls go on as always. For an owner's call, ask the advisor, apply its
+recommendation, record it as **provisional (advisor)** and keep working. Stop and wait only for
+what is irreversible or outward-facing: cloud resources, purchases, keys, sending anything
+outside, deleting data.
 
 ## Recording
 
@@ -91,7 +103,7 @@ commit**. Formats for an entry, a provisional entry and an amendment: [reference
 
 ## Review rounds
 
-About daily, the main session collects every provisional entry since the last review into one
-round for the owner: one numbered item per entry, "confirmed" or the change. Record the round
-as its own entry. A changed answer goes back to the session that owns the code as a follow-up
+About daily, the main session collects every provisional entry since the last review (owner's
+calls only; the advisor's calls stand) into one round for the owner: one numbered item per
+entry, "confirmed" or the change. Record the round as its own entry. A changed answer goes back to the session that owns the code as a follow-up
 fix. Format: [references/formats.md](references/formats.md#review-round).

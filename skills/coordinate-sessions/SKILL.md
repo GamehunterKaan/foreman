@@ -42,8 +42,8 @@ Match the model to the work, for sessions and subagents alike:
   read-only work: searches, file sweeps, status checks. Give a subagent the cheaper model unless
   its task needs judgement.
 
-A cheaper session that hits a design question takes it to the advisor like any other; it doesn't
-decide it alone. Move a task up a model when it stalls or its results come back wrong.
+A cheaper session that hits an advisor's or owner's call (decision-rounds skill) routes it like
+any other; it doesn't decide it alone. Move a task up a model when it stalls or its results come back wrong.
 
 ## Keeping the issues current
 
