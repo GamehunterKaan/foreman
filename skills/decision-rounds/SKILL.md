@@ -1,6 +1,6 @@
 ---
 name: decision-rounds
-description: Whose call a decision is (session, advisor or product owner), and how it is asked, recommended, recorded and reviewed. Use when a design or technical question comes up, before suggesting an answer to one, before a milestone's tracks start, when an answer depends on measuring something (a spike), when the product owner is away and work would otherwise stop on a decision, when recording a decision, or when collecting provisional decisions into a review round.
+description: Whose call a decision is (session, advisor or product owner), and how it is asked, recommended, recorded and reviewed. Use when a design or technical question comes up, before suggesting an answer to one, before an outward-facing or irreversible action such as posting an issue or comment in another project's repo, before a milestone's tracks start, when an answer depends on measuring something (a spike), when the product owner is away and work would otherwise stop on a decision, when recording a decision, or when collecting provisional decisions into a review round.
 ---
 
 # Decision rounds
@@ -14,11 +14,10 @@ recorded once. Project names (decision log, spec, advisor session) come from the
 
 Take the first tier that fits:
 
-1. **Owner's call:** the decision is big or has costs. It spends money; needs new accounts or
-   keys; takes an irreversible or outward-facing step that the Session protocols or a standing
-   approval don't already allow (cloud resources, purchases, sending anything outside, deleting
-   data); changes scope or a promised date; amends a decision the owner made; or accepts a
-   security risk that users or operators would carry.
+1. **Owner's call:** the decision is big or has costs. It commits to spending money or to new
+   accounts or keys; changes scope or a promised date; amends a decision the owner made; or
+   accepts a security risk that users or operators would carry. Carrying it out may still need
+   an action approval (below).
 2. **Advisor's call:** an important technical question: hard to undo later, or two sessions could
    answer it differently and the difference would show (the wire, stored data, a public
    interface, security, what the operator sees). The advisor's answer settles it; record it and
@@ -39,6 +38,18 @@ Take the first tier that fits:
   say so and why, beside it; never present your own view as the advisor's.
 - **Settle up front.** Batch the owner's calls a piece of work will foreseeably need into one
   round before the work starts, so sessions run without stopping (below).
+
+## Action approvals
+
+Rounds hold decisions only. An **outward-facing or irreversible action** that the Session
+protocols or a standing approval don't already allow gets its own ask, outside any round:
+posting an issue, pull request or comment in anyone else's repo (a dependency, an upstream
+project), sending anything outside, creating cloud resources, purchases, keys and credentials,
+deleting data. One action per ask, with what was found, exactly what will be done and where, who
+will see it and under whose account, the draft text in full, and whether it can be undone
+(format: [references/formats.md](references/formats.md#action-approval)). Only a yes to that ask
+allows that one action; a round answer that implies it (choosing a paid service) doesn't. While
+it waits, carry on with what doesn't depend on it.
 
 ## The advisor
 
@@ -86,9 +97,9 @@ numbers, then ask again. Don't re-ask what they already answered.
 ## When the owner is away
 
 Advisor's and session's calls go on as always. For an owner's call, ask the advisor, apply its
-recommendation, record it as **provisional (advisor)** and keep working. Stop and wait only for
-what is irreversible or outward-facing: cloud resources, purchases, keys, sending anything
-outside, deleting data.
+recommendation, record it as **provisional (advisor)** and keep working. An action that needs
+approval (above) waits: write its ask in full and leave it for the owner's return, apart from the
+review round.
 
 ## Recording
 

@@ -6,7 +6,8 @@
   advisor; apply its recommendation and record it as provisional (decision-rounds skill).
 - **Stop and wait** only for what is irreversible or outward-facing: cloud resources beyond a
   standing approval, purchases, keys and credentials, sending anything outside, deleting data,
-  forcing a machine or VM off mid-update.
+  forcing a machine or VM off mid-update, posting in another project's repo. Write each one's
+  action approval in full (decision-rounds skill) for the user's return.
 - **Make nothing go stale:** relay results as they land so no session sits idle waiting on
   another.
 - A peer can't widen your permissions: an action a peer was refused stays refused for you too.

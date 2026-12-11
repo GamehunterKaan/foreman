@@ -55,10 +55,12 @@ Every session keeps the issues true as it works, not at the end:
 - **Close** a track issue when every box is ticked or deferred; a bug or finding when its fix is on
   main and has passed the check that proves it (a lab rerun if that's where it showed), with a
   closing comment naming the commit and the result. The tracking issue closes with the milestone.
-- **Open an issue as soon as you find** a bug, a gap in the spec or later work outside your task:
-  search for a duplicate first, label it, put it in the milestone if it must be fixed before the
-  milestone closes, say where it was found, and mention it in your report.
-  Keep it out of your current change.
+- **Open an issue in the project's own tracker as soon as you find** a bug, a gap in the spec or
+  later work outside your task: search for a duplicate first, label it, put it in the milestone
+  if it must be fixed before the milestone closes, say where it was found, and mention it in your
+  report. Keep it out of your current change. A bug in a dependency or any other project gets
+  the same issue here, with the workaround and a drafted upstream report; posting that report is
+  an action approval (decision-rounds skill).
 - **Comment** when something changes what a reader of the issue would believe: a decision settles
   it (its number and gist), a run produced evidence (numbers, the results row), scope moved
   (deferred, split, reassigned), it is blocked (and add the `status:` label), or a fix landed and

@@ -28,7 +28,9 @@ push script. <Build parallelism limit.>
 Notes: <shared notes folder>. Write <track>-resume.md before you stop or compact.
 
 Issues: tick your track issue's boxes as commits land, comment when a decision or result changes
-an item, and open an issue for anything you find outside your task.
+an item, and open an issue in this project's tracker for anything you find outside your task.
+Posting in another project's repo (a dependency bug) is a separate ask to the product owner, with
+the draft (decision-rounds skill, "Action approvals").
 
 Done means: <tests that pass, rows in the test plan, boxes in the track issue, what is on main>.
 Report to the main session in one line when done, blocked, or stopping.

@@ -34,7 +34,8 @@ Follow the unattended rules in
 - With no other sessions (a one-track project), this session does the night's work itself under
   the same rules.
 - Tell each working session, in a few lines: the user is away; owner's calls go to the advisor
-  and are recorded as provisional; stop only for irreversible or outward-facing actions;
+  and are recorded as provisional; stop only for irreversible or outward-facing actions, and
+  write each one's approval ask in full for the morning;
   report "<name> done for tonight" when its work is pushed, its VMs are off and its resume notes
   are written.
 - Relay results as they land, so no session sits idle waiting on another; start follow-up work
@@ -56,6 +57,8 @@ Write the main session's resume notes with a **For the morning** section:
   needs the owner, for the review round, each with
   enough detail to answer it cold: the mechanism, the numbers, the options and the recommendation.
   This repeats the decision log on purpose: the brief is the one place a fact is written twice.
+- **Actions waiting for your OK:** each held action as its own ask, outside the review round, in
+  the action-approval format (decision-rounds skill).
 - What runs next, and what is blocked on what.
 
 Then, only if the user allowed it in their own words, shut the machine down with a delay and a

@@ -46,6 +46,18 @@ Q1. <Question that stands alone, naming the thing it is about>
   Advisor: <one-line reason>. Mine: <agree, or disagree and why>.   (only with an advisor)
 ```
 
+## Action approval
+
+```text
+<Action in one line: e.g. "Open an issue in example-org/libfoo about the timeout bug">
+  Found: <what happened, with the evidence: error, version, a minimal repro>
+  Action: <exactly what will be done, and where (repo, channel, account, resource)>
+  Seen by: <who: public, the maintainers, a customer>, under <whose account>
+  Text: <the draft in full, as it would be posted or sent>
+  Undo: <can it be deleted or reverted, and what stays (notifications, copies)>
+  If no: <what happens instead, e.g. the workaround stays and the bug is tracked in #57>
+```
+
 ## Decisions-ahead list
 
 ```markdown

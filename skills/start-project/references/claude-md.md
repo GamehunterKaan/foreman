@@ -39,7 +39,10 @@ Use the SPEC glossary's words in code, UI, docs and logs: <the main words>.
   fixed or raised.
 - A surprise that cost time goes into docs/lessons.md the same day.
 - Small commits, pushed as work progresses with the push script (once there is a remote).
-- Self-contained or later work becomes an issue.
+- Self-contained or later work becomes an issue in this project's tracker.
+- An outward-facing action not covered by the standing approvals (an issue or comment in a
+  dependency's repo, anything sent outside) is asked on its own, never in a round, with the
+  finding, the draft and who will see it (decision-rounds skill, "Action approvals").
 
 ## Session protocols
 
