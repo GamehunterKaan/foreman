@@ -96,8 +96,9 @@ open-questions section, not in your head.
 ## 7. Hand over
 
 1. `git init` if there is no repo; commit the documents. Pushing, creating a remote repo and
-   opening issues are outward-facing: ask first. With a remote, open the first milestone's
-   tracking issue and one issue per track, each with its checklist (coordinate-sessions skill).
+   creating milestones and issues are outward-facing: ask first. With a remote, create the GitHub
+   milestone `M0` and open in it the tracking issue and one issue per track, each with its
+   checklist (coordinate-sessions skill).
    Without one, the same checklists go in the notes folder, `M0-track-<x>.md`.
 2. Tell the user what was written, the first milestone's tracks and how to start them: one
    session per track with coordinate-sessions' brief, or, for a small project, carry on here.

@@ -54,7 +54,7 @@ Use the SPEC glossary's words in code, UI, docs and logs: <the main words>.
 - **Gate:** `<command>` must pass before a push that changes more than docs. [none]
 - **Push:** `<command>` (takes the shared push lock, rebases, pushes). [git pull --rebase && git push; with no remote yet, commits stay local]
 - **Build parallelism on a shared machine:** `<limit>`. [unlimited]
-- **Issues:** labels `type:`, `area:`, `status:`; milestones are labels `milestone: M<n>`. [no tracker: checklists in the notes folder, `M<n>-tracking.md` and `M<n>-track-<x>.md`]
+- **Issues:** labels `type:`, `area:`, `status:`; each milestone is a GitHub milestone titled `M<n>`. [no tracker: checklists in the notes folder, `M<n>-tracking.md` and `M<n>-track-<x>.md`]
 - **Standing approvals:** <what sessions may do without asking, e.g. "cloud test stacks, destroyed after use">. [none]
 - **Never touch:** <machines, cloud resources or files no session may change>.
 ```

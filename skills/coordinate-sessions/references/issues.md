@@ -1,7 +1,10 @@
 # Milestone and track issues
 
-Labels: one `type:`, one or more `area:`, `milestone: M<n>`, and a `status:` when it waits on
-something.
+Both issue types go in the GitHub milestone titled `M<n>` (`gh issue create --milestone M2`;
+`gh issue edit` moves one). `gh` has no milestone command: create it with
+`gh api repos/{owner}/{repo}/milestones -f title=M2 -f description="<name>. Tracking: #40"`.
+
+Labels: one `type:`, one or more `area:`, and a `status:` when it waits on something.
 
 ## Tracking issue
 

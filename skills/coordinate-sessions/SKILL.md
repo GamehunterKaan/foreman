@@ -17,10 +17,10 @@ up from those alone. Project names come from the **Session protocols** block in 
    round cuts the work **by directory**, so no two tracks write the same files; it names the
    critical path, the order of work and who owns shared files (generated code, the spec's
    sections, lab files).
-2. **Open the issues right after the track round, before any track starts:** one
-   "M<n> tracking" issue whose checklist is the milestone's acceptance boxes and its tracks, and
-   one issue per track, "Part of" it, whose checklist is that track's work items. A track added
-   later gets its own issue. Templates: [references/issues.md](references/issues.md); keeping
+2. **Open the issues right after the track round, before any track starts:** create the GitHub
+   milestone `M<n>`, then, in it, one "M<n> tracking" issue whose checklist is the milestone's
+   acceptance boxes and its tracks, and one issue per track, "Part of" it, whose checklist is
+   that track's work items. A track added later gets its own issue in the same milestone. Templates: [references/issues.md](references/issues.md); keeping
    them current: below. Without an issue tracker, the same checklists live in the notes folder
    (`M<n>-tracking.md`, `M<n>-track-<x>.md`) and the same rules apply to them.
 3. **Hand out decision numbers in blocks of ten** per track. The main session takes the next free
@@ -56,7 +56,8 @@ Every session keeps the issues true as it works, not at the end:
   main and has passed the check that proves it (a lab rerun if that's where it showed), with a
   closing comment naming the commit and the result. The tracking issue closes with the milestone.
 - **Open an issue as soon as you find** a bug, a gap in the spec or later work outside your task:
-  search for a duplicate first, label it, say where it was found, and mention it in your report.
+  search for a duplicate first, label it, put it in the milestone if it must be fixed before the
+  milestone closes, say where it was found, and mention it in your report.
   Keep it out of your current change.
 - **Comment** when something changes what a reader of the issue would believe: a decision settles
   it (its number and gist), a run produced evidence (numbers, the results row), scope moved

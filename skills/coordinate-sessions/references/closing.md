@@ -13,4 +13,7 @@ issue numbers>. *Where it was checked:* <each environment and the scenarios run 
 milestone>.
 ```
 
-4. Update the project's status paragraph (in CLAUDE.md or the README) in the same commit.
+4. **Close the GitHub milestone** once no open issue is left in it: move each leftover to a later
+   milestone first, as the closing entry says. Closing the issues doesn't close it:
+   `gh api -X PATCH repos/{owner}/{repo}/milestones/<number> -f state=closed`.
+5. Update the project's status paragraph (in CLAUDE.md or the README) in the same commit.
