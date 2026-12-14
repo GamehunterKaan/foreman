@@ -33,23 +33,10 @@ first round, so the user can correct it:
 
 ## 3. Interview in rounds
 
-Treat the design as a **tree**: each decision opens the decisions that depend on it. Each round
-asks the **frontier**, every question whose prerequisites are already answered, numbered, each
-with your recommended answer, worded so "yes" accepts it (format: decision-rounds'
-[formats.md](../decision-rounds/references/formats.md#question-to-the-product-owner)). Recompute
-the frontier after each round; a question that depends on one still open waits. The branches to
-cover: [references/branches.md](references/branches.md).
-
-- **An answer that fits no option:** restate your reading of it at the top of the next round, for
-  correction.
-- **A later finding undercuts a confirmed answer:** reopen it in the next round, with what the
-  finding costs.
-- **An answer that depends on how something actually behaves** (speed, a platform's quirk, a
-  library's limit) is a **spike**: measure it before asking, following
-  [references/spikes.md](references/spikes.md). A spike that downloads gigabytes, costs money or
-  changes the machine outside the folder needs the user's OK first, or becomes M0's first box.
-- **A judgement only the user's senses can make** (how a voice sounds, how a screen looks): show
-  them the artefact and ask.
+Ask in rounds, recomputing the frontier of the design tree after each, by the rules in
+[references/interview.md](references/interview.md). The branches to cover:
+[references/branches.md](references/branches.md). A spike the user declines becomes M0's first
+box.
 
 ## 4. The plan
 
@@ -105,4 +92,5 @@ open-questions section, not in your head.
 
 From here on, the documents stay current through the other skills: decision-rounds appends to
 the log and updates the spec in the same commit; any session that hits a surprise adds it to
-lessons; every feature lands with its test-plan rows.
+lessons; every feature lands with its test-plan rows. New features and changes start with
+`/plan-change`.
