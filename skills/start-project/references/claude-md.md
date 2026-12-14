@@ -1,6 +1,6 @@
 # CLAUDE.md template
 
-start-project and init-project write this into the project's `CLAUDE.md`, filled in. An existing
+start-project and adopt-project write this into the project's `CLAUDE.md`, filled in. An existing
 project can paste just the **Session protocols** block; the other skills read the names from it,
 and a line left out falls back to the default in brackets.
 

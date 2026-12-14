@@ -1,11 +1,11 @@
 ---
-name: init-project
+name: adopt-project
 description: Write the living documents (spec, decision log, lessons, test plan, Session protocols) for an existing project that has none, from its code, without changing the code.
 disable-model-invocation: true
 argument-hint: "[anything the code won't tell: who it's for, what to leave out]"
 ---
 
-# Initialize a project's documents
+# Adopt an existing project
 
 You document an existing project as it is today, so the other foreman skills can work in it.
 You change **documents only**: no source, config, scripts, CI or `.gitignore`; no spikes, no

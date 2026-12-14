@@ -23,7 +23,7 @@ Decisions are numbered `P1`, `P2`, … within the file, so they never collide wi
 # <Change>: plan (<date>)
 
 This project has no living documents yet; this file is the change's record until
-`/init-project` folds it in.
+`/adopt-project` folds it in.
 
 ## What changes
 <Behaviour before and after; non-goals; the code it touches.>
@@ -41,5 +41,5 @@ This project has no living documents yet; this file is the change's record until
 Advisor: <session name, the built-in tool, or none>. Tracks: <names and the directories each owns>.
 ```
 
-At hand-over, tell the user in one line that `/init-project` turns this into the project's
+At hand-over, tell the user in one line that `/adopt-project` turns this into the project's
 documents and folds the plan files in.

@@ -14,7 +14,7 @@ You type four of them:
 | Command | What it does |
 |---|---|
 | `/start-project <idea>` | Interviews you about the idea in rounds of questions, each with a recommended answer, until the design is settled; then writes `SPEC.md`, `docs/decisions.md`, `docs/lessons.md`, the test plan and results log, and `CLAUDE.md`, and splits the work into milestones and tracks. |
-| `/init-project [context]` | For an existing project with no docs: reads the code and writes `SPEC.md` (what the code does today), `docs/decisions.md`, `docs/lessons.md`, the test plan and results log, and the Session protocols in `CLAUDE.md`, merged into any existing one. Changes no code; asks one round about what the code can't show. |
+| `/adopt-project [context]` | For an existing project with no docs: reads the code and writes `SPEC.md` (what the code does today), `docs/decisions.md`, `docs/lessons.md`, the test plan and results log, and the Session protocols in `CLAUDE.md`, merged into any existing one. Changes no code; asks one round about what the code can't show. |
 | `/plan-change <feature or change>` | Interviews you about a new feature, improvement or change the same way, sending technical questions to the advisor session (and starting it if none is running); then amends the spec, decision log and test plan (or, in a project without them, records the change in a plan file under `docs/plans/`), splits the work into tracks and milestones where it needs them, and opens the issues. |
 | `/goodnight [what's allowed]` | Settles tonight's foreseeable decisions before you leave, keeps the sessions working and relaying overnight, winds them down, writes a morning brief and, if you allowed it, shuts the machine down. |
 
@@ -43,7 +43,7 @@ Or copy the folders under `skills/` into `~/.claude/skills/` (every project) or 
 ## Set up a project
 
 A new project: run `/start-project` with your idea. An existing project with no docs: run
-`/init-project`; it documents the code as it is. New work on either later: `/plan-change`.
+`/adopt-project`; it documents the code as it is. New work on either later: `/plan-change`.
 
 To set up an existing project by hand instead, paste the **Session protocols** block from
 [skills/start-project/references/claude-md.md](skills/start-project/references/claude-md.md)
