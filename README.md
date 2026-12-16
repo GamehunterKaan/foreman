@@ -23,7 +23,7 @@ Claude reaches for the other five on its own when the situation matches:
 | Skill | Reach for it when |
 |---|---|
 | `decision-rounds` | A design question comes up; before a milestone (the decisions-ahead list); an answer that needs measuring (a spike); you're away and work would stop on a decision; recording a decision; collecting provisional decisions into a review. |
-| `coordinate-sessions` | Planning a milestone, cutting work into tracks, briefing a track, relaying between sessions, landing order, closing a milestone. |
+| `coordinate-sessions` | Planning a milestone, cutting work into tracks, briefing a track, clearing, compacting, renaming or archiving sessions, relaying between sessions, landing order, closing a milestone. |
 | `verification` | A feature lands and needs its tests; choosing where and how often a test runs; recording a lab, cloud, hardware or long run; before a release or a milestone's close. |
 | `hands-on-checks` | A check needs your hands: real hardware, passwords and sign-ins, approval prompts. You type every secret; Claude prepares, guides and records. |
 | `session-hygiene` | Pushing; before compacting or ending a session; leaving sessions running overnight; winding down and shutting down; scarce usage or a loaded machine. |

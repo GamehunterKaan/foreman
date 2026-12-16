@@ -1,6 +1,6 @@
 ---
 name: coordinate-sessions
-description: How a main session runs a project across parallel coding sessions. Use when planning a milestone, cutting work into tracks, starting or briefing a track session, choosing which model a session or subagent runs on, ticking, closing, opening or commenting on issues, relaying results, approvals or blockers between sessions, deciding who may edit which files or in what order changes land, or closing a milestone.
+description: How a main session runs a project across parallel coding sessions. Use when planning a milestone, cutting work into tracks, starting or briefing a track session, giving a session its next task, clearing, compacting, renaming or archiving a session, choosing which model a session or subagent runs on, ticking, closing, opening or commenting on issues, relaying results, approvals or blockers between sessions, deciding who may edit which files or in what order changes land, or closing a milestone.
 ---
 
 # Coordinating sessions
@@ -30,6 +30,23 @@ up from those alone. Project names come from the **Session protocols** block in 
 
 Write a brief that stands alone; the template is [references/brief.md](references/brief.md).
 Start each independent task in its own session; never two writers on one set of files.
+
+## Session lifecycle
+
+The main session keeps the session list lean, using the app's session tools where they exist.
+
+- **Next task for a session that finished one:** once its resume notes are written
+  (session-hygiene skill), pick by how much of its context the new task needs:
+  - **Compact** it when the new task builds on what it knows: the same files or decisions, the
+    next item on its track. If the main session can't compact another session, ask the user to
+    run `/compact` in it.
+  - **Clear** it when the new task is less related, then send the new brief.
+  - **Start a fresh session** for work that runs in parallel with it.
+- **Rename** a session when its task changes, so its name says what it does now. The main and
+  advisor sessions keep the names in the Session protocols.
+- **Archive** a session, without asking, once its work is on main, its issue is closed or handed
+  on, its resume notes are written and nothing waits on it; archiving can be undone. The main and
+  advisor sessions, and any session the user is talking to, stay.
 
 ## Choosing the model
 
